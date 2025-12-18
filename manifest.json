@@ -1,0 +1,44 @@
+{
+  "name": "Pagina de Sherlock Holmes",
+  "short_name": "Sherlock Holmes",
+  "description": "App fanpage de la serie Sherlock Holmes",
+  "start_url": "/app/",
+  "scope": "./app/",
+  "display": "standalone",
+  "background_color": "#2b3328",
+  "theme_color": "#2b3328",
+  "orientation": "portrait",
+  "lang": "es-AR",
+  "icons": [
+    {
+      "src": "iconos/icon-57.png",
+      "sizes": "57x57",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-76.png",
+      "sizes": "76x76",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-100.png",
+      "sizes": "100x100",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-120.png",
+      "sizes": "120x120",
+      "type": "image/png"
+    },
+    {
+      "src": "iconos/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    }
+  ]
+}
